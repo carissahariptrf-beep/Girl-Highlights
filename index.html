@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Girl Highlights — fashion, fragrance, beauty, and accessories for your everyday highlights.">
+  <title>Girl Highlights | Your Style, Your Highlights</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little something to make every day feel special ✦</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Girl Highlights home">
+      <span class="brand-mark">GH</span>
+      <span class="brand-name">GIRL HIGHLIGHTS<small>YOUR STYLE, YOUR HIGHLIGHTS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a>
+      <a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#products">Explore collection <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY EDIT · EST. 2026</p>
+        <h1>Find your little<br><em>highlight.</em></h1>
+        <p class="hero-text">Thoughtful finds for your everyday style. Discover fashion, fragrance, beauty, and accessories in one lovely place.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#products">Shop the collection <span>↗</span></a>
+          <a class="text-link" href="#about">Get to know us</a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> Curated for the little moments that make you, you.</div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1100&q=85" alt="Fashion styling bernuansa beige">
+        <div class="hero-stamp"><span>STYLE</span><b>with<br>feeling</b><span>✦ 2026 ✦</span></div>
+        <div class="floating-caption">THE SOFT<br>EDIT — No. 01</div>
+      </div>
+    </section>
+
+    <section class="category-strip section-wrap" aria-label="Kategori produk">
+      <span>FASHION</span><i>✦</i><span>FRAGRANCE</span><i>✦</i><span>BEAUTY</span><i>✦</i><span>ACCESSORIES</span>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85" alt="Inspirasi gaya fashion sehari-hari">
+        <span class="image-label">A STYLE THAT FEELS LIKE YOU</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">A NOTE FROM US</p>
+        <h2>Little details.<br><em>Lovely difference.</em></h2>
+        <p>Girl Highlights adalah online shop yang menghadirkan pilihan fashion, parfum, beauty, dan accessories untuk melengkapi gaya sehari-hari. Kami percaya bahwa tampil menarik tidak harus rumit — cukup temukan detail kecil yang membuatmu lebih percaya diri.</p>
+        <div class="values">
+          <div><b>01</b><span>Curated picks<br><small>Pilihan produk yang menarik</small></span></div>
+          <div><b>02</b><span>Everyday style<br><small>Mudah dipadukan sehari-hari</small></span></div>
+          <div><b>03</b><span>Easy shopping<br><small>Praktis melalui marketplace</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE GIRL HIGHLIGHTS EDIT</p><h2>Find your <em>favourite.</em></h2></div>
+          <p>Explore the little things<br>that make a big difference.</p>
+        </div>
+        <div class="filter-bar" id="filterBar" aria-label="Filter produk">
+          <button class="filter-btn active" data-filter="all">All items</button>
+          <button class="filter-btn" data-filter="fashion">Fashion</button>
+          <button class="filter-btn" data-filter="fragrance">Fragrance</button>
+          <button class="filter-btn" data-filter="beauty">Beauty</button>
+          <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="fashion" data-name="The Everyday Dress" data-description="Dress pilihan untuk tampilan effortless dari aktivitas santai hingga acara spesial." data-price="Cek harga di Shopee" data-image="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=85">
+            <button class="product-image" aria-label="Lihat detail The Everyday Dress"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=85" alt="Dress wanita warna netral"><span class="product-tag">FASHION</span><span class="quick-view">Quick view ↗</span></button>
+            <div class="product-info"><div><h3>The Everyday Dress</h3><p>Effortless everyday look</p></div><span class="price">Cek harga</span></div>
+          </article>
+          <article class="product-card" data-category="fragrance" data-name="Soft Notes Perfume" data-description="Inspirasi parfum untuk melengkapi suasana dan karakter personalmu. Pilihan aroma dan ukuran mengikuti stok toko." data-price="Cek harga di Shopee" data-image="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85">
+            <button class="product-image" aria-label="Lihat detail Soft Notes Perfume"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85" alt="Botol parfum elegan"><span class="product-tag">FRAGRANCE</span><span class="quick-view">Quick view ↗</span></button>
+            <div class="product-info"><div><h3>Soft Notes Perfume</h3><p>Your signature scent</p></div><span class="price">Cek harga</span></div>
+          </article>
+          <article class="product-card" data-category="beauty" data-name="Beauty Essentials" data-description="Pilihan beauty essentials untuk melengkapi rutinitas perawatan dan penampilan sehari-hari." data-price="Cek harga di Shopee" data-image="https://images.unsplash.com/photo- makeup-?auto=format&fit=crop&w=900&q=85">
+            <button class="product-image" aria-label="Lihat detail Beauty Essentials"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85" alt="Produk beauty dan skincare"><span class="product-tag">BEAUTY</span><span class="quick-view">Quick view ↗</span></button>
+            <div class="product-info"><div><h3>Beauty Essentials</h3><p>Little self-care moments</p></div><span class="price">Cek harga</span></div>
+          </article>
+          <article class="product-card" data-category="accessories" data-name="Everyday Accessories" data-description="Aksesori simpel sebagai sentuhan akhir untuk membuat penampilan terasa lebih personal." data-price="Cek harga di Shopee" data-image="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85">
+            <button class="product-image" aria-label="Lihat detail Everyday Accessories"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85" alt="Aksesori perhiasan wanita"><span class="product-tag">ACCESSORIES</span><span class="quick-view">Quick view ↗</span></button>
+            <div class="product-info"><div><h3>Everyday Accessories</h3><p>The finishing touch</p></div><span class="price">Cek harga</span></div>
+          </article>
+        </div>
+        <p class="catalog-note">*Katalog ini merupakan contoh tampilan. Silakan sesuaikan foto, nama, deskripsi, harga, dan tautan dengan produk asli di toko.</p>
+      </div>
+    </section>
+
+    <section class="gallery section-wrap" id="gallery">
+      <div class="section-heading">
+        <div><p class="eyebrow">A LITTLE INSPIRATION</p><h2>The moodboard <em>gallery.</em></h2></div>
+        <p>Pieces, details, and moments<br>to inspire your next look.</p>
+      </div>
+      <div class="gallery-grid">
+        <img class="gallery-tall" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Inspirasi fashion"><img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=85" alt="Produk perawatan kecantikan"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=85" alt="Detail aksesori"><img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=700&q=85" alt="Parfum"><div class="gallery-quote">“Make room for<br>your own kind<br>of beautiful.” <span>— GIRL HIGHLIGHTS</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div><p class="eyebrow">LET'S KEEP IN TOUCH</p><h2>Your next highlight<br>is just a click <em>away.</em></h2><p>Temukan koleksi Girl Highlights dan lakukan pemesanan melalui marketplace.</p></div>
+        <div class="contact-card">
+          <span class="contact-icon">GH</span><h3>Girl Highlights</h3><p>Online Store · Indonesia</p>
+          <a class="button button-dark" id="shopLink" href="https://shopee.co.id/" target="_blank" rel="noopener">Visit our Shopee <span>↗</span></a>
+          <small>Jam layanan: Senin–Sabtu, 09.00–17.00 WIB<br>Jam layanan dapat disesuaikan dengan operasional toko.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">GH</span><span class="brand-name">GIRL HIGHLIGHTS<small>YOUR STYLE, YOUR HIGHLIGHTS</small></span></a><span>© 2026 Girl Highlights. Made with care.</span><a href="#home">Back to top ↑</a></footer>
+
+  <div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel"><button class="modal-close" data-close aria-label="Tutup">×</button><img id="modalImage" src="" alt=""><div class="modal-copy"><p class="eyebrow">GIRL HIGHLIGHTS PICK</p><h2 id="modalTitle"></h2><p id="modalDescription"></p><strong id="modalPrice"></strong><a class="button button-dark" id="modalBuy" href="https://shopee.co.id/" target="_blank" rel="noopener">Check on Shopee ↗</a></div></div>
+  </div>
+</body>
+</html>
